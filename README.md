@@ -1,6 +1,6 @@
 # AMZN 15m OHLCV US stocks Historical Data — Free Sample
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Dataset rows](https://img.shields.io/badge/full_dataset-80_602_rows-blue)](https://getdata.finance/datasets/amzn) [![Updated](https://img.shields.io/badge/weekly_update-every_Saturday_8am_UTC-green)](https://getdata.finance) [![Full data on getdata.finance](https://img.shields.io/badge/download-getdata.finance-orange)](https://getdata.finance/datasets/amzn)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Dataset rows](https://img.shields.io/badge/full_dataset-80_706_rows-blue)](https://getdata.finance/datasets/amzn) [![Updated](https://img.shields.io/badge/weekly_update-every_Saturday_8am_UTC-green)](https://getdata.finance) [![Full data on getdata.finance](https://img.shields.io/badge/download-getdata.finance-orange)](https://getdata.finance/datasets/amzn)
 
 ### -> [**Download the full AMZN dataset on getdata.finance**](https://getdata.finance/datasets/amzn)
 
@@ -23,11 +23,11 @@
 
 - **Ultra high-quality 15m OHLCV** for **Amazon** (US stocks)
 - **Clean CSV schema** — `datetime, open, high, low, close, volume` (no gaps in formatting)
-- **Free evaluation sample** on GitHub (`15m`) · **11 timeframes** on [getdata.finance](https://getdata.finance/datasets/amzn) · **80,602** `15m` rows in the full archive
+- **Free evaluation sample** on GitHub (`15m`) · **11 timeframes** on [getdata.finance](https://getdata.finance/datasets/amzn) · **80,706** `15m` rows in the full archive
 - Built for **backtesting**, **algorithmic trading** and **quantitative finance** workflows
 - **Weekly refresh** — [getdata.finance](https://getdata.finance) every **Saturday, 8am UTC+0**; GitHub `15m` sample updated in sync
 
-> **Sample on GitHub** · `AMZN_15m.csv` (3,696 rows, `2026-02-06` -> `2026-09-01`, 244.40 KB). **Full archive on [getdata.finance](https://getdata.finance/datasets/amzn)** — **80,602** `15m` rows (full `1m`: 636,515), **11 timeframes**, `2011-05-09` -> `2026-09-01`.
+> **Sample on GitHub** · `AMZN_15m.csv` (3,255 rows, `2026-03-10` -> `2026-09-08`, 200.70 KB). **Full archive on [getdata.finance](https://getdata.finance/datasets/amzn)** — **80,706** `15m` rows (full `1m`: 636,515), **11 timeframes**, `2011-05-09` -> `2026-09-08`.
 
 ## Download sample
 
@@ -45,9 +45,9 @@ Full archive & live chart on getdata.finance: **[https://getdata.finance/dataset
 |---|--:|---|
 | Instrument | Amazon · US stocks | Amazon · US stocks |
 | Timeframes | `15m` (sample) | **11** — 1m · 3m · 5m · 15m · 30m · 1H · 4H · 12H · 1D · 3D · 1W |
-| 15m rows | 3,696 | **80,602** |
-| Size | 244.40 KB | full ZIP on [getdata.finance](https://getdata.finance/datasets/amzn) |
-| Period | `2026-02-06` -> `2026-09-01` | `2011-05-09` -> `2026-09-01` |
+| 15m rows | 3,255 | **80,706** |
+| Size | 200.70 KB | full ZIP on [getdata.finance](https://getdata.finance/datasets/amzn) |
+| Period | `2026-03-10` -> `2026-09-08` | `2011-05-09` -> `2026-09-08` |
 | File | `AMZN_15m.csv` | ZIP on [getdata.finance](https://getdata.finance/datasets/amzn) |
 | Coverage report | — | [AMZN coverage](https://getdata.finance/coverage/amzn) |
 | Updates | Weekly (Saturday, 8am UTC+0) — GitHub sample | Weekly (Saturday, 8am UTC+0) — all timeframes |
@@ -75,21 +75,21 @@ First and latest rows from the GitHub sample **`AMZN_15m.csv`**:
 
 | datetime | open | high | low | close | volume |
 | --- | --- | --- | --- | --- | --- |
-| 2026-02-06T20:00:00+00:00 | 208.7 | 210.16 | 208.41 | 210.02 | 2530 |
-| 2026-02-06T20:15:00+00:00 | 210.02 | 211.45 | 209.96 | 210.84 | 2883 |
-| 2026-02-06T20:30:00+00:00 | 210.84 | 212.09 | 210.7 | 211.91 | 3360 |
-| 2026-02-06T20:45:00+00:00 | 211.91 | 214.45 | 211.7 | 213.32 | 4850 |
-| 2026-02-09T14:30:00+00:00 | 213.32 | 213.32 | 206.43 | 209.86 | 7329 |
+| 2026-03-10T18:45:00+00:00 | 220.28 | 220.64 | 219.99 | 220.13 | 6307 |
+| 2026-03-10T19:00:00+00:00 | 220.13 | 220.61 | 220 | 220.41 | 5517 |
+| 2026-03-10T19:15:00+00:00 | 220.41 | 220.61 | 219.66 | 219.86 | 5492 |
+| 2026-03-10T19:30:00+00:00 | 219.86 | 220.48 | 219.76 | 220.17 | 6811 |
+| 2026-03-10T19:45:00+00:00 | 220.17 | 220.34 | 219.59 | 220.15 | 5027 |
 
 **Last rows**
 
 | datetime | open | high | low | close | volume |
 | --- | --- | --- | --- | --- | --- |
-| 2026-09-01T18:45:00+00:00 | 253.87 | 253.92 | 253.47 | 253.61 | 1331 |
-| 2026-09-01T19:00:00+00:00 | 253.61 | 253.88 | 253.57 | 253.83 | 1054 |
-| 2026-09-01T19:15:00+00:00 | 253.83 | 254.13 | 253.59 | 253.68 | 1076 |
-| 2026-09-01T19:30:00+00:00 | 253.68 | 253.8 | 253.42 | 253.8 | 1104 |
-| 2026-09-01T19:45:00+00:00 | 253.8 | 254.51 | 253.67 | 254.48 | 1824 |
+| 2026-09-08T18:45:00+00:00 | 257.01 | 257.22 | 255.94 | 256.81 | 2545 |
+| 2026-09-08T19:00:00+00:00 | 256.81 | 257.36 | 256.72 | 256.8 | 2038 |
+| 2026-09-08T19:15:00+00:00 | 256.8 | 257.24 | 256.5 | 257.03 | 1681 |
+| 2026-09-08T19:30:00+00:00 | 257.03 | 257.14 | 256.38 | 256.79 | 1973 |
+| 2026-09-08T19:45:00+00:00 | 256.79 | 257.03 | 256.28 | 256.73 | 2700 |
 
 ## Schema
 
@@ -154,7 +154,7 @@ print(pf.stats())
 
 ## Download full data
 
-The complete **AMZN** archive on **[getdata.finance](https://getdata.finance/datasets/amzn)** includes **11 OHLCV timeframes** (1m · 3m · 5m · 15m · 30m · 1H · 4H · 12H · 1D · 3D · 1W) — **80,602** rows at `15m`, plus all other timeframes in the same ZIP.
+The complete **AMZN** archive on **[getdata.finance](https://getdata.finance/datasets/amzn)** includes **11 OHLCV timeframes** (1m · 3m · 5m · 15m · 30m · 1H · 4H · 12H · 1D · 3D · 1W) — **80,706** rows at `15m`, plus all other timeframes in the same ZIP.
 
 **[-> Get the full AMZN dataset on getdata.finance](https://getdata.finance/datasets/amzn)**
 
